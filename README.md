@@ -1,5 +1,6 @@
-<img width="1672" height="941" alt="Janela iluminada, programador sob a lua" src="https://github.com/user-attachments/assets/35a635b7-79eb-4cc3-aa96-616ac851f66e" />
 <div align="center">
+
+<img width="100%" alt="Programador trabalhando à noite em uma casa sob a lua, em pixel art animada" src="https://github.com/user-attachments/assets/f8be137f-6b97-49f5-b561-31e8cef812bb" />
 
 # Jonas Nunes
 
