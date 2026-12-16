@@ -1,3 +1,4 @@
+<img width="1672" height="941" alt="Janela iluminada, programador sob a lua" src="https://github.com/user-attachments/assets/35a635b7-79eb-4cc3-aa96-616ac851f66e" />
 <div align="center">
 
 # Jonas Nunes
