@@ -1,6 +1,5 @@
 <div align="center">
-
-<img width="100%" alt="Programador trabalhando à noite em uma casa sob a lua, em pixel art animada" src="https://github.com/user-attachments/assets/f8be137f-6b97-49f5-b561-31e8cef812bb" />
+<img width="100%" alt="Programador trabalhando à noite em uma casa sob a lua, em pixel art animada" src="https://github.com/user-attachments/assets/f576c762-0750-4ec2-a634-b4cd7212c2d7" />
 
 # Jonas Nunes
 
